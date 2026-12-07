@@ -19,42 +19,45 @@ I enjoy building hands-on projects, exploring cloud-native tools, and solving re
 🎯 Focused on building reliable and scalable cloud infrastructure
 🌏 Interested in international Cloud & DevOps opportunities
 
-## ☁️ Cloud Skills
-
-AWS Services
-Amazon EC2
-Amazon S3
-AWS IAM
-Amazon RDS
-AWS Lambda
-Amazon CloudFront
-Amazon SNS
-AWS Budgets
-S3 Event Notifications
-Static Website Hosting
-Cloud Architecture Fundamentals
+🛠️ Technical Skills:
 
 ☁️ Cloud Computing
+AWS EC2 S3 Lambda
 
-- AWS (EC2, S3, IAM, RDS, Lambda, CloudFront, SNS)
-- Cloud Architecture Fundamentals
+🐧 Operating Systems
+Linux Ubuntu
 
-## 🛠️ Technical Skills
-- Terraform
-- Jenkins
-- Docker
-- Kubernetes
-- Grafana
-- Linux
-- Git, GitHub, GitLab
-- Python, SQL, Excel
+🔧 Version Control
+Git GitHub GitLab
 
-## 🚀 Featured Projects
-### AWS S3 & CloudFront Static Website Hosting
-Built and deployed a static website using AWS S3 and CloudFront with Terraform.
+⚙️ DevOps Tools:
+Jenkins Docker Kubernetes Terraform Grafana
 
-### Jenkins CI/CD Practice
-Implemented CI/CD pipelines using Jenkins.
+📊 Programming & Analytics:
+Python SQL Excel
+
+🏆 Professional Certifications
+
+
+Cloud & DevOps Training:
+
+CloudDevOpsHub – Batch 45
+Git and GitHub
+GitLab
+Jenkins and CI/CD
+Linux Administration
+AWS Cloud Computing
+Docker and Kubernetes Fundamentals
+Terraform and Infrastructure as Code
+
+Featured projects:
+
+AWS S3 and CloudFront Project
+Static website deployment using AWS S3, CloudFront and Terraform.
+
+Jenkins CI/CD Practice
+Hands-on practice with Jenkins pipelines, agents and automation.
+
 
 ## 📫 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/avishek-deb-roy-7795278b
