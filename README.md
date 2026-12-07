@@ -9,7 +9,6 @@ Passionate Cloud & DevOps Engineer focused on Cloud Computing, Infrastructure Au
 
 ## ☁️ Cloud Skills
 - AWS (EC2, S3, IAM, RDS, Lambda, CloudFront, SNS)
-- Static Website Hosting
 - Cloud Architecture Fundamentals
 
 ## 🛠️ Technical Skills
