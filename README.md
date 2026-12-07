@@ -22,19 +22,19 @@ I enjoy building hands-on projects, exploring cloud-native tools, and solving re
 🛠️ **Technical Skills:**
 
 ☁️ **Cloud Computing:**
-AWS EC2 S3 Lambda
+AWS, EC2, S3, Lambda
 
 🐧 **Operating Systems:**
-Linux Ubuntu
+Linux, Ubuntu
 
 🔧 **Version Control:**
-Git GitHub GitLab
+Git, GitHub, GitLab
 
 ⚙️ **DevOps Tools:**
-Jenkins Docker Kubernetes Terraform Grafana
+Jenkins, Docker, Kubernetes, Terraform, Grafana
 
 📊 **Programming & Analytics:**
-Python SQL Excel
+Python, SQL, Excel
 
 **Cloud & DevOps Training:**
 
