@@ -7,7 +7,35 @@
 ## 🚀 About Me
 Passionate Cloud & DevOps Engineer focused on Cloud Computing, Infrastructure Automation, CI/CD, and modern DevOps technologies.
 
+I enjoy building hands-on projects, exploring cloud-native tools, and solving real-world infrastructure challenges. My goal is to design reliable, scalable, and automated cloud solutions while continuously improving my technical expertise.
+
+☁️ Learning AWS Cloud Services & Architecture
+🐧 Practicing Linux Administration
+🔧 Working with Git, GitHub & GitLab
+⚙️ Learning Jenkins & CI/CD Pipelines
+🐳 Exploring Docker & Kubernetes
+🏗️ Practicing Terraform & Infrastructure as Code
+📊 Professional background in Python & Data Analytics
+🎯 Focused on building reliable and scalable cloud infrastructure
+🌏 Interested in international Cloud & DevOps opportunities
+
 ## ☁️ Cloud Skills
+
+AWS Services
+Amazon EC2
+Amazon S3
+AWS IAM
+Amazon RDS
+AWS Lambda
+Amazon CloudFront
+Amazon SNS
+AWS Budgets
+S3 Event Notifications
+Static Website Hosting
+Cloud Architecture Fundamentals
+
+☁️ Cloud Computing
+
 - AWS (EC2, S3, IAM, RDS, Lambda, CloudFront, SNS)
 - Cloud Architecture Fundamentals
 
@@ -19,7 +47,7 @@ Passionate Cloud & DevOps Engineer focused on Cloud Computing, Infrastructure Au
 - Grafana
 - Linux
 - Git, GitHub, GitLab
-- Python, SQL, Power BI, Excel
+- Python, SQL, Excel
 
 ## 🚀 Featured Projects
 ### AWS S3 & CloudFront Static Website Hosting
