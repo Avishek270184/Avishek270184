@@ -1,4 +1,16 @@
-## Hi there 👋
+I am Avishek Deb Roy, a Cloud & DevOps Engineer passionate about Cloud Computing, Infrastructure Automation, CI/CD and modern DevOps technologies.
+
+I enjoy learning new technologies, implementing hands-on projects and solving real-world technical challenges.
+
+☁️ Learning AWS Cloud Services and Architecture
+🐧 Practicing Linux Administration
+🔧 Working with Git, GitHub and GitLab
+⚙️ Learning Jenkins and CI/CD Pipelines
+🐳 Exploring Docker and Kubernetes
+🏗️ Practicing Terraform and Infrastructure as Code
+📊 Professional background in Python and Data Analytics
+🎯 Focused on building reliable and scalable cloud infrastructure
+🌏 Interested in international Cloud & DevOps opportunities.
 
 <!--
 **Avishek270184/Avishek270184** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
