@@ -72,7 +72,7 @@ I am following the [55 Sessions Challenge by CloudDevOpsHub](https://github.com/
 |---|---|---|---|
 | 1 | DevOps introduction | [Post][PASTE-YOUR-LINKEDIN-POST-LINK](https://www.linkedin.com/in/avishek-deb-roy-7795278b/recent-activity/all/) | [Screenshots](https://github.com/Avishek270184/MultiCloud-DevOps-AI-Challenge/tree/main/my-progress) |
 
-# 📫** Connect With Me**
+# 📫 Connect With Me
 [LinkedIn](https://www.linkedin.com/in/avishek-deb-roy-7795278b/)
 - New Delhi, India
 
