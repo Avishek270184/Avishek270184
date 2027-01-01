@@ -60,7 +60,7 @@ Static website deployment using AWS S3, CloudFront and Terraform.
 2. Jenkins CI/CD Practice
 Hands-on practice with Jenkins pipelines, agents and automation.
 
-## I am learning Multi Cloud + DevOps with AI, 55 Live & Interactive session in 90 Day's with 10 Realtime Project's.
+## **I am learning Multi Cloud + DevOps with AI, 55 Live & Interactive session in 90 Day's with 10 Realtime Project's.**
 
 [![My 55 Sessions Challenge](https://github.com/Avishek270184/MultiCloud-DevOps-AI-Challenge)
 
